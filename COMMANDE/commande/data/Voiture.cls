@@ -5,7 +5,7 @@ Property marque As %String;
 
 Property modele As %String;
 
-Property categorie As %String(VALUELIST = "'2 places', 'Cabriolet', 'Berline', 'Monospace', '4x4', '7 places'");
+Property categorie As %String(VALUELIST = "'Cabriolet', 'Berline', 'Monospace', '4x4'");
 
 Property plaque As %String(MAXLEN = 9, MINLEN = 9);
 
