@@ -106,7 +106,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\r\n    \"sinistre\":{\r\n        \"codeSinistre\":\"101\",\r\n        \"libelleSinistre\":\"Libelle\",\r\n        \"detailSinistre\":\"detail\"\r\n\r\n    }\r\n}",
+							"raw": "{\r\n    \"sinistre\":{\r\n        \"codeSinistre\":\"101\",\r\n        \"labelSinistre\":\"Libelle hyper long pour pas dire grand chose finalement\",\r\n        \"detailSinistre\":\"detail\"\r\n\r\n    }\r\n}",
 							"options": {
 								"raw": {
 									"language": "json"
